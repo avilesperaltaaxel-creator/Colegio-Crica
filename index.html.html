@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conoce Colegio CRICA en Chilpancingo, Guerrero. Niveles educativos, propuesta formativa, instalaciones y proceso de admisión.">
+  <meta name="theme-color" content="#073b63">
+  <title>Colegio CRICA | Educación que inspira</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --navy:#073b63;--blue:#087eb5;--sky:#39b9e8;--ice:#eaf8fd;
+      --gold:#f4bd55;--ink:#183247;--muted:#647889;--white:#fff;
+      --paper:#f7fbfd;--line:#dceaf0;--shadow:0 18px 50px rgba(7,59,99,.12);
+      --radius:22px;--max:1160px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{font-family:"DM Sans",sans-serif;color:var(--ink);background:var(--white);line-height:1.65}
+    img{max-width:100%;display:block}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .container{width:min(var(--max),calc(100% - 40px));margin-inline:auto}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:25px;height:2px;background:var(--gold)}
+    .section{padding:94px 0}
+    .section-head{max-width:700px;margin-bottom:42px}
+    .section-head h2{font:800 clamp(2rem,4vw,3.1rem)/1.12 Manrope,sans-serif;color:var(--navy);margin:14px 0}
+    .section-head p{color:var(--muted);font-size:1.04rem}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:800;border:1px solid transparent;transition:.25s;cursor:pointer}
+    .btn-primary{background:var(--gold);color:#17334a;box-shadow:0 10px 25px #f4bd5540}
+    .btn-primary:hover{transform:translateY(-3px);box-shadow:0 14px 28px #f4bd5560}
+    .btn-outline{border-color:#ffffff80;color:white;background:#ffffff12}
+    .btn-outline:hover{background:white;color:var(--navy)}
+    .topbar{background:var(--navy);color:#d9edf7;font-size:.83rem;padding:8px 0}
+    .topbar .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    .topbar a:hover{color:var(--gold)}
+    header{position:sticky;top:0;z-index:50;background:#ffffffed;backdrop-filter:blur(14px);border-bottom:1px solid #e8f0f4}
+    .navbar{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:11px;min-width:max-content}
+    .brand-mark{width:46px;height:46px;border-radius:15px;background:linear-gradient(145deg,var(--sky),var(--navy));display:grid;place-items:center;color:white;font:800 1.15rem Manrope;box-shadow:0 8px 18px #087eb533}
+    .brand-name{font:800 1.1rem Manrope;color:var(--navy);line-height:1.1}
+    .brand-name small{display:block;font:600 .62rem "DM Sans";letter-spacing:.12em;color:var(--muted);margin-top:4px}
+    .nav-links{display:flex;align-items:center;gap:23px;font-size:.88rem;font-weight:700;color:#39576b}
+    .nav-links a{transition:.2s}
+    .nav-links a:hover{color:var(--blue)}
+    .nav-cta{padding:11px 17px;font-size:.85rem}
+    .menu-btn{display:none;border:0;background:var(--ice);color:var(--navy);border-radius:12px;padding:10px;font-size:1.2rem}
+    .hero{position:relative;overflow:hidden;color:white;background:linear-gradient(115deg,#052f50 0%,#075b88 55%,#0c8ab9 100%);min-height:640px;display:flex;align-items:center}
+    .hero:before,.hero:after{content:"";position:absolute;border:1px solid #ffffff20;border-radius:50%;pointer-events:none}
+    .hero:before{width:650px;height:650px;right:-130px;top:-180px}
+    .hero:after{width:480px;height:480px;right:-45px;top:-95px}
+    .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center;padding:76px 0}
+    .hero .eyebrow{color:#aeeaff}
+    .hero h1{font:800 clamp(2.8rem,6vw,5.15rem)/1.03 Manrope,sans-serif;letter-spacing:-.045em;margin:20px 0}
+    .hero h1 span{color:var(--gold)}
+    .hero-copy{max-width:590px;color:#e1f2fa;font-size:1.08rem;margin-bottom:29px}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+    .hero-note{display:flex;align-items:center;gap:12px;margin-top:34px;color:#d7edf7;font-size:.88rem}
+    .hero-note strong{color:white}
+    .hero-photo{position:relative}
+    .hero-photo img{width:100%;height:440px;object-fit:cover;border-radius:32px 32px 110px 32px;border:8px solid #ffffff20;box-shadow:0 28px 65px #001c3280}
+    .photo-tag{position:absolute;bottom:25px;left:-28px;background:white;color:var(--navy);padding:17px 20px;border-radius:17px;box-shadow:var(--shadow);max-width:220px}
+    .photo-tag b{display:block;font:800 1.05rem Manrope}
+    .photo-tag span{font-size:.8rem;color:var(--muted)}
+    .trust-strip{background:var(--ice);padding:22px 0}
+    .trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+    .trust-item{display:flex;align-items:center;gap:12px;color:var(--navy);font-weight:800;font-size:.92rem}
+    .trust-icon{width:42px;height:42px;display:grid;place-items:center;background:white;border-radius:13px;font-size:1.2rem}
+    .intro-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:center}
+    .intro-image{position:relative}
+    .intro-image img{height:470px;width:100%;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow)}
+    .image-caption{position:absolute;bottom:20px;left:20px;right:20px;padding:15px 18px;background:#073b63e8;color:white;border-radius:15px;font-size:.88rem}
+    .intro-copy h2{font:800 clamp(2rem,4vw,3rem)/1.12 Manrope;color:var(--navy);margin:14px 0 20px}
+    .intro-copy p{color:var(--muted);margin-bottom:15px}
+    .check-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:25px 0}
+    .check-list li{font-weight:700;color:#31536a;font-size:.92rem}
+    .check-list li:before{content:"✓";color:#0795b7;font-weight:900;margin-right:9px}
+    .levels{background:var(--paper)}
+    .level-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .level-card{background:white;border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.28s;box-shadow:0 8px 24px #073b6308}
+    .level-card:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+    .level-img{height:165px;overflow:hidden}
+    .level-img img{height:100%;width:100%;object-fit:cover;transition:.5s}
+    .level-card:hover .level-img img{transform:scale(1.06)}
+    .level-body{padding:22px}
+    .level-number{font-size:.72rem;font-weight:800;letter-spacing:.12em;color:var(--blue)}
+    .level-body h3{font:800 1.3rem Manrope;color:var(--navy);margin:7px 0}
+    .level-body p{font-size:.9rem;color:var(--muted);min-height:74px}
+    .text-link{display:inline-flex;align-items:center;gap:8px;color:var(--blue);font-weight:800;font-size:.9rem;margin-top:15px}
+    .text-link:hover{gap:13px}
+    .feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .feature{padding:27px;border:1px solid var(--line);border-radius:19px;background:white;transition:.25s}
+    .feature:hover{border-color:#9bdcf0;transform:translateY(-4px)}
+    .feature-icon{width:52px;height:52px;border-radius:16px;background:var(--ice);display:grid;place-items:center;font-size:1.5rem;margin-bottom:18px}
+    .feature h3{font:800 1.12rem Manrope;color:var(--navy);margin-bottom:8px}
+    .feature p{font-size:.93rem;color:var(--muted)}
+    .campus{background:linear-gradient(120deg,#062f50,#075b88);color:white}
+    .campus .section-head h2{color:white}
+    .campus .section-head p{color:#d4e9f4}
+    .campus-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:22px}
+    .campus-main,.campus-side article{position:relative;overflow:hidden;border-radius:22px;min-height:250px}
+    .campus-main img,.campus-side img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
+    .campus-main:after,.campus-side article:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#031f36dd,transparent 70%)}
+    .campus-main{min-height:520px}
+    .campus-side{display:grid;gap:22px}
+    .campus-side article{min-height:249px}
+    .campus-label{position:absolute;z-index:2;bottom:22px;left:24px;right:24px}
+    .campus-label h3{font:800 1.35rem Manrope}
+    .campus-label p{font-size:.88rem;color:#e0f0f7}
+    .notice{font-size:.8rem;color:#b9d9e8;margin-top:20px}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
+    .step{padding:24px;border-radius:18px;background:var(--paper);border:1px solid var(--line)}
+    .step:before{counter-increment:step;content:"0" counter(step);display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:var(--navy);color:white;font:800 1rem Manrope;margin-bottom:17px}
+    .step h3{font:800 1.05rem Manrope;color:var(--navy);margin-bottom:8px}
+    .step p{font-size:.9rem;color:var(--muted)}
+    .quote-band{background:var(--ice);padding:62px 0;text-align:center}
+    .quote-band blockquote{max-width:800px;margin:auto;font:700 clamp(1.35rem,3vw,2.15rem)/1.35 Manrope;color:var(--navy)}
+    .quote-band p{color:var(--muted);margin-top:15px}
+    .faq-list{max-width:850px}
+    .faq-item{border-bottom:1px solid var(--line)}
+    .faq-question{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;text-align:left;padding:20px 0;border:0;background:none;color:var(--navy);font-weight:800;cursor:pointer}
+    .faq-question span:last-child{font-size:1.4rem;color:var(--blue);transition:.2s}
+    .faq-answer{display:none;color:var(--muted);padding:0 30px 20px 0;font-size:.95rem}
+    .faq-item.active .faq-answer{display:block}
+    .faq-item.active .faq-question span:last-child{transform:rotate(45deg)}
+    .contact{background:var(--paper)}
+    .contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px}
+    .contact-info{background:var(--navy);color:white;padding:34px;border-radius:23px}
+    .contact-info h3{font:800 1.6rem Manrope;margin-bottom:12px}
+    .contact-info>p{color:#d1e7f2;margin-bottom:25px}
+    .contact-line{display:flex;gap:13px;margin:20px 0;color:#e7f5fb;font-size:.92rem}
+    .contact-line b{display:block;color:white}
+    .contact-form{background:white;padding:34px;border:1px solid var(--line);border-radius:23px;box-shadow:0 12px 35px #073b6308}
+    .contact-form h3{font:800 1.45rem Manrope;color:var(--navy);margin-bottom:20px}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+    .field{display:flex;flex-direction:column;gap:7px}
+    .field.full{grid-column:1/-1}
+    .field label{font-size:.83rem;font-weight:800;color:#39576b}
+    .field input,.field select,.field textarea{width:100%;border:1px solid var(--line);border-radius:11px;padding:12px 13px;font:inherit;color:var(--ink);background:#fbfdfe;outline:none}
+    .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--sky);box-shadow:0 0 0 3px #39b9e822}
+    .field textarea{min-height:105px;resize:vertical}
+    .form-note{font-size:.78rem;color:var(--muted);margin-top:12px}
+    footer{background:#042943;color:#d4e6ef;padding:45px 0 20px}
+    .footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:35px;padding-bottom:32px}
+    footer h3{color:white;font:800 1.05rem Manrope;margin-bottom:13px}
+    footer p,footer li{font-size:.88rem;color:#b9d0dd}
+    footer ul{list-style:none;display:grid;gap:8px}
+    footer a:hover{color:var(--gold)}
+    .copyright{border-top:1px solid #ffffff20;padding-top:18px;text-align:center;font-size:.78rem;color:#94b5c7}
+    .floating-contact{position:fixed;right:20px;bottom:20px;z-index:40;width:56px;height:56px;border-radius:50%;background:#19a86b;color:white;display:grid;place-items:center;font-size:1.5rem;box-shadow:0 10px 28px #063d2c55}
+    .floating-contact:hover{transform:translateY(-4px)}
+    @media(max-width:950px){
+      .nav-links{gap:13px;font-size:.8rem}.nav-cta{display:none}
+      .hero-grid{gap:30px}.level-grid{grid-template-columns:repeat(2,1fr)}
+      .steps{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:760px){
+      .section{padding:70px 0}.topbar .container{justify-content:center;text-align:center}
+      .navbar{height:70px}.menu-btn{display:block}
+      .nav-links{display:none;position:absolute;top:70px;left:0;right:0;background:white;padding:18px 24px 25px;box-shadow:0 15px 25px #073b6318;flex-direction:column;align-items:stretch}
+      .nav-links.open{display:flex}.nav-links a{padding:9px 0;font-size:.95rem}
+      .hero{min-height:0}.hero-grid,.intro-grid,.campus-grid,.contact-grid{grid-template-columns:1fr}
+      .hero-grid{padding:65px 0 80px}.hero-photo{margin:10px 0 0 20px}.hero-photo img{height:330px}
+      .photo-tag{left:-18px}.trust-grid{grid-template-columns:repeat(2,1fr)}
+      .intro-image img{height:340px}.feature-grid{grid-template-columns:repeat(2,1fr)}
+      .campus-main{min-height:350px}.campus-side{grid-template-columns:1fr 1fr}
+      .campus-side article{min-height:210px}.footer-grid{grid-template-columns:1fr 1fr}
+    }
+    @media(max-width:520px){
+      .container{width:min(var(--max),calc(100% - 30px))}
+      .hero h1{font-size:2.65rem}.hero-actions .btn{width:100%}
+      .trust-grid,.level-grid,.feature-grid,.steps,.campus-side,.form-grid,.footer-grid{grid-template-columns:1fr}
+      .level-body p{min-height:0}.check-list{grid-template-columns:1fr}
+      .contact-info,.contact-form{padding:25px}
+      .floating-contact{width:50px;height:50px;right:14px;bottom:14px}
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <span>📍 Chilpancingo de los Bravo, Guerrero</span>
+      <span><a href="tel:+527474949749">☎ (747) 494 9749</a> &nbsp;·&nbsp; <a href="mailto:admoncrica@gmail.com">✉ admoncrica@gmail.com</a></span>
+    </div>
+  </div>
+
+  <header>
+    <div class="container navbar">
+      <a class="brand" href="#inicio" aria-label="Colegio CRICA, inicio">
+        <span class="brand-mark">C</span>
+        <span class="brand-name">COLEGIO CRICA<small>APRENDER · CRECER · TRASCENDER</small></span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="#nosotros">Nosotros</a><a href="#niveles">Niveles</a><a href="#modelo">Modelo educativo</a>
+        <a href="#instalaciones">Instalaciones</a><a href="#admisiones">Admisiones</a><a href="#contacto">Contacto</a>
+      </nav>
+      <a class="btn btn-primary nav-cta" href="#contacto">Solicitar información ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Centro Recreativo, Infantil y Cultural A.C.</span>
+          <h1>Un gran futuro<br>comienza <span>aquí.</span></h1>
+          <p class="hero-copy">Acompañamos a niñas, niños y jóvenes en cada etapa de su formación, impulsando el aprendizaje, la curiosidad y los valores que construyen un mejor mañana.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#niveles">Conoce nuestros niveles <span>→</span></a>
+            <a class="btn btn-outline" href="#contacto">Quiero información</a>
+          </div>
+          <div class="hero-note"><span>✦</span><span><strong>Educación para cada etapa</strong><br>Preescolar · Primaria · Secundaria · Bachillerato</span></div>
+        </div>
+        <div class="hero-photo">
+          <img src="escudo c crica.webp" alt="Estudiantes aprendiendo en un entorno escolar">
+          <div class="photo-tag"><b>Crecer aprendiendo</b><span>Una comunidad que inspira y acompaña.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-strip">
+      <div class="container trust-grid">
+        <div class="trust-item"><span class="trust-icon">🎒</span> Formación integral</div>
+        <div class="trust-item"><span class="trust-icon">💡</span> Aprendizaje activo</div>
+        <div class="trust-item"><span class="trust-icon">💙</span> Valores humanos</div>
+        <div class="trust-item"><span class="trust-icon">🤝</span> Comunidad y familia</div>
+      </div>
+    </div>
+
+    <section class="section" id="nosotros">
+      <div class="container intro-grid">
+        <div class="intro-image">
+          <img src="Captura de pantalla 2026-12-01 190402.png" alt="Ambiente de aprendizaje escolar">
+          <div class="image-caption">Cada estudiante tiene talentos únicos. Nuestro compromiso es ayudarle a descubrirlos.</div>
+        </div>
+        <div class="intro-copy">
+          <span class="eyebrow">Conócenos</span>
+          <h2>Educamos personas, construimos posibilidades.</h2>
+          <p>El <strong>Colegio CRICA (Centro Recreativo, Infantil y Cultural A.C.)</strong> es una institución educativa privada ubicada en Chilpancingo de los Bravo, Guerrero.</p>
+          <p>Creemos que la educación va más allá del salón de clases: se construye con conocimientos, experiencias, convivencia y el acompañamiento de las familias.</p>
+          <p>Buscamos ofrecer un entorno en el que cada alumno pueda desarrollar sus capacidades, fortalecer su confianza y prepararse para los retos de cada nueva etapa.</p>
+          <ul class="check-list"><li>Desarrollo académico</li><li>Convivencia respetuosa</li><li>Creatividad y curiosidad</li><li>Colaboración con familias</li></ul>
+          <a class="text-link" href="#modelo">Descubre nuestra propuesta <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section levels" id="niveles">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Nuestra oferta educativa</span>
+          <h2>Una etapa para descubrir. Otra para llegar más lejos.</h2>
+          <p>Conoce los niveles educativos que puedes presentar en la oferta del Colegio CRICA. Consulta directamente con la institución la disponibilidad, grados y planes vigentes.</p>
+        </div>
+        <div class="level-grid">
+          <article class="level-card">
+            <div class="level-img"><img src="" alt="Niños en etapa preescolar"></div>
+            <div class="level-body"><span class="level-number">01 · PRIMEROS DESCUBRIMIENTOS</span><h3>Preescolar</h3><p>Aprender jugando, explorar el entorno y fortalecer habilidades sociales, lenguaje y autonomía.</p><a class="text-link" href="#preescolar">Ver información →</a></div>
+          </article>
+          <article class="level-card">
+            <div class="level-img"><img src="Captura de pantalla 2026-12-02 073710.png" alt="Alumnos de primaria en clase"></div>
+            <div class="level-body"><span class="level-number">02 · BASES PARA EL FUTURO</span><h3>Primaria</h3><p>Consolidar conocimientos, hábitos de estudio, pensamiento crítico y gusto por aprender.</p><a class="text-link" href="#primaria">Ver información →</a></div>
+          </article>
+          <article class="level-card">
+            <div class="level-img"><img src="Captura de pantalla 2026-12-02 074054.png" alt="Jóvenes estudiantes colaborando"></div>
+            <div class="level-body"><span class="level-number">03 · IDENTIDAD Y PROYECTO</span><h3>Secundaria</h3><p>Impulsar la independencia, el análisis, la responsabilidad y la toma de decisiones.</p><a class="text-link" href="#secundaria">Ver información →</a></div>
+          </article>
+          <article class="level-card">
+            <div class="level-img"><img src="Captura de pantalla 2026-12-02 073425.png" alt="Estudiantes de bachillerato trabajando en equipo"></div>
+            <div class="level-body"><span class="level-number">04 · PREPARACIÓN PARA LO QUE SIGUE</span><h3>Bachillerato</h3><p>Profundizar conocimientos y desarrollar herramientas para continuar estudios y proyectos.</p><a class="text-link" href="#bachillerato">Ver información →</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="modelo">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Nuestra propuesta formativa</span>
+          <h2>Aprender también es experimentar, compartir y crear.</h2>
+          <p>Una experiencia educativa de calidad se construye con buenos hábitos, acompañamiento y oportunidades para poner el conocimiento en práctica.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature"><div class="feature-icon">📚</div><h3>Aprendizaje significativo</h3><p>Conectar los contenidos escolares con situaciones, preguntas y experiencias de la vida cotidiana.</p></article>
+          <article class="feature"><div class="feature-icon">🧠</div><h3>Pensamiento crítico</h3><p>Promover la curiosidad, la reflexión, la resolución de problemas y la capacidad de argumentar.</p></article>
+          <article class="feature"><div class="feature-icon">🎨</div><h3>Creatividad y expresión</h3><p>Dar espacio a las ideas, la imaginación, la expresión artística y el descubrimiento de talentos.</p></article>
+          <article class="feature"><div class="feature-icon">🌱</div><h3>Formación en valores</h3><p>Fortalecer el respeto, la honestidad, la empatía, la responsabilidad y la solidaridad.</p></article>
+          <article class="feature"><div class="feature-icon">🏃</div><h3>Bienestar y desarrollo</h3><p>Reconocer la importancia del movimiento, la convivencia y el equilibrio en la vida escolar.</p></article>
+          <article class="feature"><div class="feature-icon">👨‍👩‍👧</div><h3>Familia y escuela</h3><p>Construir una comunicación cercana con madres, padres y tutores durante el proceso educativo.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section campus" id="instalaciones">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Espacios para aprender</span>
+          <h2>Un entorno que acompaña cada descubrimiento.</h2>
+          <p>Los espacios escolares deben favorecer el aprendizaje, la convivencia y el desarrollo de distintas habilidades.</p>
+        </div>
+        <div class="campus-grid">
+          <article class="campus-main">
+            <img src="promocional 5.jpg" alt="Edificio escolar">
+            <div class="campus-label"><h3>Entorno escolar</h3><p>Conoce los espacios y servicios disponibles en el plantel.</p></div>
+          </article>
+          <div class="campus-side">
+            <article><img src="salon 67.jpg" alt="Salón de clases"><div class="campus-label"><h3>Salones de clase</h3><p>Espacios para aprender y colaborar.</p></div></article>
+            <article><img src="promocional 3.webp" alt="Libros y materiales de estudio"><div class="campus-label"><h3>Lectura y recursos</h3><p>Materiales que despiertan la curiosidad.</p></div></article>
+          </div>
+        </div>
+        <p class="notice">Nota para publicación: las fotografías son ilustrativas y no representan necesariamente instalaciones reales del Colegio CRICA. Sustitúyelas por fotos autorizadas del plantel y confirma qué espacios y servicios están disponibles.</p>
+      </div>
+    </section>
+
+    <section class="section" id="admisiones">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Admisiones</span>
+          <h2>El primer paso para formar parte de CRICA.</h2>
+          <p>El equipo escolar puede orientarte sobre disponibilidad de lugares, requisitos y fechas del ciclo escolar.</p>
+        </div>
+        <div class="steps">
+          <article class="step"><h3>Solicita información</h3><p>Contáctanos para conocer los niveles, grados y disponibilidad.</p></article>
+          <article class="step"><h3>Agenda una visita</h3><p>Pregunta por la posibilidad de conocer el plantel y resolver tus dudas.</p></article>
+          <article class="step"><h3>Reúne documentos</h3><p>Solicita la lista oficial de documentos según el nivel y grado.</p></article>
+          <article class="step"><h3>Confirma inscripción</h3><p>Recibe indicaciones sobre fechas, costos y formalización del proceso.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-band">
+      <div class="container">
+        <blockquote>“La educación abre puertas, fortalece valores y ayuda a cada estudiante a construir su propio camino.”</blockquote>
+        <p>Colegio CRICA · Chilpancingo, Guerrero</p>
+      </div>
+    </section>
+
+    <section class="section" id="preguntas">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Resolvemos tus dudas</span>
+          <h2>Preguntas frecuentes</h2>
+          <p>Si necesitas información específica, ponte en contacto con el colegio.</p>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item"><button class="faq-question"><span>¿Qué niveles educativos ofrece el Colegio CRICA?</span><span>+</span></button><div class="faq-answer">En esta propuesta se muestran preescolar, primaria, secundaria y bachillerato. Confirma con la administración cuáles niveles y grados están actualmente disponibles.</div></div>
+          <div class="faq-item"><button class="faq-question"><span>¿Cómo puedo conocer las instalaciones?</span><span>+</span></button><div class="faq-answer">Puedes comunicarte por teléfono o correo para preguntar por horarios y disponibilidad de visitas al plantel.</div></div>
+          <div class="faq-item"><button class="faq-question"><span>¿Cuáles son los requisitos de inscripción?</span><span>+</span></button><div class="faq-answer">Los requisitos pueden variar por nivel y grado. Solicita a la administración la lista oficial y las fechas del proceso.</div></div>
+          <div class="faq-item"><button class="faq-question"><span>¿Cuáles son los horarios de atención?</span><span>+</span></button><div class="faq-answer">El horario proporcionado para esta página es de lunes a viernes, de 7:00 a.m. a 4:00 p.m. Confirma que siga vigente antes de publicar.</div></div>
+          <div class="faq-item"><button class="faq-question"><span>¿Dónde se encuentra el colegio?</span><span>+</span></button><div class="faq-answer">Privada Eleuterio Catalán Memije #5, colonia Balcones de Tepango, C.P. 39090, Chilpancingo de los Bravo, Guerrero.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Estamos para ayudarte</span>
+          <h2>Conversemos sobre el futuro de tu familia.</h2>
+          <p>Solicita información sobre niveles, admisiones y visitas al colegio.</p>
+        </div>
+        <div class="contact-grid">
+          <aside class="contact-info">
+            <h3>Contacto CRICA</h3>
+            <p>Comunícate directamente con la institución. Será un gusto orientarte.</p>
+            <div class="contact-line"><span>📍</span><div><b>Dirección</b>Privada Eleuterio Catalán Memije #5, Col. Balcones de Tepango, C.P. 39090, Chilpancingo de los Bravo, Guerrero.</div></div>
+            <div class="contact-line"><span>☎</span><div><b>Teléfono</b><a href="tel:+527474949749">(747) 494 9749</a></div></div>
+            <div class="contact-line"><span>✉</span><div><b>Correo electrónico</b><a href="mailto:admoncrica@gmail.com">admoncrica@gmail.com</a></div></div>
+            <div class="contact-line"><span>🕒</span><div><b>Horario indicado</b>Lunes a viernes · 7:00 a.m. – 4:00 p.m.</div></div>
+            <a class="btn btn-primary" style="margin-top:12px" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Colegio+CRICA+Chilpancingo+Guerrero">Ver ubicación en Maps ↗</a>
+          </aside>
+          <form class="contact-form" id="contactForm">
+            <h3>Envíanos tu consulta</h3>
+            <div class="form-grid">
+              <div class="field"><label for="nombre">Nombre del tutor</label><input id="nombre" name="nombre" autocomplete="name" required placeholder="Tu nombre"></div>
+              <div class="field"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" autocomplete="tel" placeholder="Tu número"></div>
+              <div class="field"><label for="nivel">Nivel de interés</label><select id="nivel" name="nivel" required><option value="">Selecciona un nivel</option><option>Preescolar</option><option>Primaria</option><option>Secundaria</option><option>Bachillerato</option><option>Otro / Información general</option></select></div>
+              <div class="field"><label for="correo">Correo electrónico</label><input id="correo" name="correo" type="email" autocomplete="email" required placeholder="nombre@correo.com"></div>
+              <div class="field full"><label for="mensaje">¿Qué información necesitas?</label><textarea id="mensaje" name="mensaje" placeholder="Cuéntanos cómo podemos ayudarte..."></textarea></div>
+              <div class="field full"><button class="btn btn-primary" type="submit">Preparar correo de contacto ↗</button></div>
+            </div>
+            <p class="form-note">Al enviar, se abrirá tu aplicación de correo con el mensaje preparado. No se almacenan datos en esta página.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div><a class="brand" href="#inicio"><span class="brand-mark">C</span><span class="brand-name" style="color:white">COLEGIO CRICA<small style="color:#b9d0dd">APRENDER · CRECER · TRASCENDER</small></span></a><p style="margin-top:18px;max-width:340px">Centro Recreativo, Infantil y Cultural A.C. Una comunidad educativa en Chilpancingo, Guerrero.</p></div>
+        <div><h3>Explora</h3><ul><li><a href="#nosotros">Nosotros</a></li><li><a href="#niveles">Niveles educativos</a></li><li><a href="#modelo">Modelo educativo</a></li><li><a href="#instalaciones">Instalaciones</a></li></ul></div>
+        <div><h3>Información</h3><ul><li><a href="#admisiones">Admisiones</a></li><li><a href="#preguntas">Preguntas frecuentes</a></li><li><a href="#contacto">Contacto</a></li><li><a href="mailto:admoncrica@gmail.com">Enviar correo</a></li></ul></div>
+      </div>
+      <div class="copyright">© <span id="year"></span> Colegio CRICA · Centro Recreativo, Infantil y Cultural A.C. · Todos los derechos reservados.</div>
+    </div>
+  </footer>
+
+  <a class="floating-contact" href="mailto:admoncrica@gmail.com" aria-label="Enviar correo al Colegio CRICA" title="Contactar">✉</a>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(isOpen));
+      menuBtn.textContent = isOpen ? '✕' : '☰';
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.textContent = '☰';
+    }));
+    document.querySelectorAll('.faq-question').forEach(button => {
+      button.addEventListener('click', () => button.parentElement.classList.toggle('active'));
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('contactForm').addEventListener('submit', event => {
+      event.preventDefault();
+      const data = new FormData(event.currentTarget);
+      const subject = encodeURIComponent('Solicitud de información - Colegio CRICA');
+      const body = encodeURIComponent(
+        `Nombre: ${data.get('nombre')}\nTeléfono: ${data.get('telefono') || 'No proporcionado'}\nNivel de interés: ${data.get('nivel')}\nCorreo: ${data.get('correo')}\n\nConsulta:\n${data.get('mensaje') || 'Solicito más información.'}`
+      );
+      window.location.href = `mailto:admoncrica@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
